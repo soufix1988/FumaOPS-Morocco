@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
-Sitemap: https://www.fumaops.com/sitemap.xml
+Sitemap: https://fumaops.com/sitemap.xml
